@@ -14,3 +14,7 @@
 
 ***
 El jugador controla a dos personajes principales, un caballero y un escudero, con diferente rango y habilidades. El juego cuenta con una estructura de pantallas formada por pequeñas mini-habitaciones. Los dos personajes sólo pueden interactuar con los objetos de su entorno inmediato. 
+
+###  Personajes
+***
+![](https://www.abandonsocios.org/wiki/images/9/9f/Knightsquire_-_Caballero.png)![](https://www.abandonsocios.org/wiki/images/f/ff/Knightsquire_-_Escudero.png)
