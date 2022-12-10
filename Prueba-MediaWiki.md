@@ -10,3 +10,7 @@
 | [5 . Imágenes](https://www.abandonsocios.org/wiki/Knightsquire#Im.C3.A1genes)|
 | [6 . Enlaces de interés](https://www.abandonsocios.org/wiki/Knightsquire#Enlaces_de_inter.C3.A9s)|
 
+### Descripción
+
+***
+El jugador controla a dos personajes principales, un caballero y un escudero, con diferente rango y habilidades. El juego cuenta con una estructura de pantallas formada por pequeñas mini-habitaciones. Los dos personajes sólo pueden interactuar con los objetos de su entorno inmediato. 
